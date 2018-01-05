@@ -1,4 +1,3 @@
-# Easy guide (I hope) to create a Portfolio Tracker
 
 
 ### Disclaimer:
