@@ -287,6 +287,11 @@ Now, add the following formula:
 ![Imgur](https://i.imgur.com/xKJUBJL.png)
 
 
+* Since the time from coinmarketcap are set in GMT+0, so you will need to set the spreadsheet settings ("File menu" -> "Spreadsheet settings" to that timezone:
+
+![Imgur](https://i.imgur.com/Bu53yfZ.jpg)
+
+
 11. If you want to have more control about how often the script is excuted, [iKrazy](https://github.com/iKrazy) added a refresh buttom as a solution (so Im stealing it.. :P):
 
 Go to Insert -> Drawing
